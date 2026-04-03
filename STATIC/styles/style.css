@@ -1,0 +1,147 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f5f7fb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 10px 30px;
+}
+
+/* Layout */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Left side */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 35px;
+    height: 35px;
+    border-radius: 6px;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Middle nav */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-links li a:hover {
+    color: #2f80ed;
+}
+
+/* Right side */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Form */
+.login-form input {
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 12px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #2f80ed;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #1c60c7;
+}
+
+.btn-secondary {
+    padding: 6px 12px;
+    background-color: #e5e7eb;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    padding: 30px;
+    flex: 1; /* pushes footer down */
+}
+
+/* FOOTER */
+.footer {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+
+.footer-left h2 {
+    margin-bottom: 5px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #2f80ed;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    color: #777;
+}

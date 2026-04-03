@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block body %}
+
+<div style="font-family: Arial, sans-serif; background-color: #f4f6f9; padding: 30px; min-height: 100vh;">
+
+    <div style="max-width: 1000px; margin: auto;">
+
+        <h1 style="text-align: center; color: #2c3e50; margin-bottom: 30px;">
+            Accounts Page
+        </h1>
+
+        <h2 style="color: #34495e; border-left: 5px solid #3498db; padding-left: 10px;">
+            Students
+        </h2>
+
+        <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 40px;">
+            <tr style="background-color: #3498db; color: white; text-align: left;">
+                <th style="padding: 12px;">ID</th>
+                <th style="padding: 12px;">Username</th>
+                <th style="padding: 12px;">Email</th>
+            </tr>
+
+            {% for s in students %}
+            <tr style="border-bottom: 1px solid #ecf0f1;">
+                <td style="padding: 12px;">{{ s["id"] }}</td>
+                <td style="padding: 12px;">{{ s["username"] }}</td>
+                <td style="padding: 12px;">{{ s["email"] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <h2 style="color: #34495e; border-left: 5px solid #2ecc71; padding-left: 10px;">
+            Teachers
+        </h2>
+
+        <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+            <tr style="background-color: #2ecc71; color: white; text-align: left;">
+                <th style="padding: 12px;">ID</th>
+                <th style="padding: 12px;">Username</th>
+                <th style="padding: 12px;">Email</th>
+            </tr>
+
+            {% for t in teachers %}
+            <tr style="border-bottom: 1px solid #ecf0f1;">
+                <td style="padding: 12px;">{{ t["id"] }}</td>
+                <td style="padding: 12px;">{{ t["username"] }}</td>
+                <td style="padding: 12px;">{{ t["email"] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Classroom</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles/style.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="nav-container">
+
+        <!-- Left side -->
+        <div class="nav-left">
+            <img src="{{ url_for('static', filename='images/logo.jpg') }}" class="logo">
+            <span class="brand">My Classroom</span>
+        </div>
+
+        <!-- Middle nav -->
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/sr">Student Register</a></li>
+            <li><a href="/tr">Teacher Register</a></li>
+            <li><a href="/account">Accounts</a></li>
+            <li><a href="/login">Login</a></li>
+        </ul>
+
+       
+
+    </div>
+</header>
+
+
+<main class="main-content">
+    {% block body %}
+    {% endblock %}
+</main>
+
+
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-left">
+            <h2>My Classroom</h2>
+            <p>Simple learning platform inspired by Canvas.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+            <a href="#">Help</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 My Classroom</p>
+    </div>
+</footer>
+
+</body>
+</html>

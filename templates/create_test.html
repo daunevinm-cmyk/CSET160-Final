@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block body %}
+
+<div style="font-family: Arial, sans-serif; background: #f4f6f9; min-height: 100vh; padding: 30px;">
+
+    <div style="max-width: 800px; margin: auto; background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+
+        <h1 style="text-align: center; color: #2c3e50; margin-bottom: 20px;">
+            Create a Test
+        </h1>
+
+        <form action="/add_test" method="POST">
+
+            <label style="font-weight: bold;">Test Name</label>
+            <input type="text" name="tname" required
+                style="width: 100%; padding: 10px; margin-top: 5px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 6px;">
+
+            <div style="padding: 15px; margin-bottom: 15px; background: #f9fafc; border-left: 5px solid #3498db; border-radius: 6px;">
+                <b>Question 1</b><br><br>
+                <input type="text" name="q1" placeholder="Question" required
+                    style="width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 5px; border: 1px solid #ccc;">
+                <input type="text" name="a1" placeholder="Answer" required
+                    style="width: 100%; padding: 8px; border-radius: 5px; border: 1px solid #ccc;">
+            </div>
+
+            <div style="padding: 15px; margin-bottom: 15px; background: #f9fafc; border-left: 5px solid #3498db; border-radius: 6px;">
+                <b>Question 2</b><br><br>
+                <input type="text" name="q2" required
+                    style="width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 5px; border: 1px solid #ccc;">
+                <input type="text" name="a2" required
+                    style="width: 100%; padding: 8px; border-radius: 5px; border: 1px solid #ccc;">
+            </div>
+
+            <div style="padding: 15px; margin-bottom: 15px; background: #f9fafc; border-left: 5px solid #3498db; border-radius: 6px;">
+                <b>Question 3</b><br><br>
+                <input type="text" name="q3" required
+                    style="width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 5px; border: 1px solid #ccc;">
+                <input type="text" name="a3" required
+                    style="width: 100%; padding: 8px; border-radius: 5px; border: 1px solid #ccc;">
+            </div>
+
+            <div style="padding: 15px; margin-bottom: 15px; background: #f9fafc; border-left: 5px solid #3498db; border-radius: 6px;">
+                <b>Question 4</b><br><br>
+                <input type="text" name="q4" required
+                    style="width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 5px; border: 1px solid #ccc;">
+                <input type="text" name="a4" required
+                    style="width: 100%; padding: 8px; border-radius: 5px; border: 1px solid #ccc;">
+            </div>
+
+            <div style="padding: 15px; margin-bottom: 20px; background: #f9fafc; border-left: 5px solid #3498db; border-radius: 6px;">
+                <b>Question 5</b><br><br>
+                <input type="text" name="q5" required
+                    style="width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 5px; border: 1px solid #ccc;">
+                <input type="text" name="a5" required
+                    style="width: 100%; padding: 8px; border-radius: 5px; border: 1px solid #ccc;">
+            </div>
+
+            <button type="submit"
+                style="width: 100%; padding: 12px; background: #3498db; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer;">
+                Create Test
+            </button>
+
+        </form>
+
+        <div style="text-align: center; margin-top: 15px;">
+            <a href="/Teacher_login" style="color: #555; text-decoration: none;">
+                ← Back
+            </a>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
